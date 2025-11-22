@@ -1,0 +1,53 @@
+```
+# Java/Maven specific
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Python (if any Python files exist in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Gradle (for Java projects)
+.gradle/
+build/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+```
