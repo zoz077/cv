@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Project Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Student Project Management System</h1>
+            <nav>
+                <button id="projectsTab" class="tab-button active">Projects</button>
+                <button id="studentsTab" class="tab-button">Students</button>
+                <button id="addProjectTab" class="tab-button">Add Project</button>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Projects Tab -->
+            <section id="projectsSection" class="tab-content active">
+                <h2>Student Projects</h2>
+                <div class="search-container">
+                    <input type="text" id="projectSearch" placeholder="Search projects...">
+                    <select id="gradeFilter">
+                        <option value="">All Grades</option>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                        <option value="D">D</option>
+                        <option value="F">F</option>
+                    </select>
+                </div>
+                <div id="projectsList" class="projects-list">
+                    <!-- Projects will be loaded here dynamically -->
+                </div>
+            </section>
+
+            <!-- Students Tab -->
+            <section id="studentsSection" class="tab-content">
+                <h2>Students</h2>
+                <div class="search-container">
+                    <input type="text" id="studentSearch" placeholder="Search students...">
+                </div>
+                <div id="studentsList" class="students-list">
+                    <!-- Students will be loaded here dynamically -->
+                </div>
+            </section>
+
+            <!-- Add Project Tab -->
+            <section id="addProjectSection" class="tab-content">
+                <h2>Add New Project</h2>
+                <form id="projectForm">
+                    <div class="form-group">
+                        <label for="studentName">Student Name:</label>
+                        <input type="text" id="studentName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="projectTitle">Project Title:</label>
+                        <input type="text" id="projectTitle" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="projectDescription">Project Description:</label>
+                        <textarea id="projectDescription" rows="4"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="grade">Grade:</label>
+                        <select id="grade" required>
+                            <option value="">Select Grade</option>
+                            <option value="A">A</option>
+                            <option value="B">B</option>
+                            <option value="C">C</option>
+                            <option value="D">D</option>
+                            <option value="F">F</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="submissionDate">Submission Date:</label>
+                        <input type="date" id="submissionDate" required>
+                    </div>
+                    
+                    <button type="submit">Add Project</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
